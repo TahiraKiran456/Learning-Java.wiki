@@ -1,0 +1,45 @@
+what is java.util.scanner?
+                          The java.util.scanner class is a simple text which can parse primitive types and strings using regular expressions.A scanning operation may block waiting for input.
+
+Classes of java.util.scanner:
+     Date 
+     Scanner
+     Timer
+     Formater
+     Linkedlist
+     Collections
+     Random
+     Bitset
+     Arrays
+Class  declaration:
+       Following is the declaration for java.util.scanner class.
+  public final class Scanner
+   extends Object
+   implements Iterator<String>
+Different method of java class scanner are as follow.
+1) int radix
+2) scanner reset
+3) void remove
+4) scanner skip(pattern pattern)
+5) Short next short()
+6) long next Long()
+7) int next Int()
+8) String next()
+9) Locale locale()
+10) boolean has next Boolean()
+Java Language:
+             Java.util package contains the classes that are fundamental to the design of java programing language.
+1-Java Sql
+          Provides the API for accessing and processing data stored in a source using the java program.
+2-Java.io
+          Java I/O (Input and Output) is used to process the input and produce the output based on the input.
+3-Java.awt
+          Java AWT (Abstract Windowing Toolkit) is an API to develop GUI or window-based application in java.
+4-Java.applet
+          Applet is a special type of program that is embedded in the webpage to generate the dynamic content. It runs inside the browser and works at client side.
+Garbage Collector:
+                  The garbage collector is a program which runs on the Java virtual Machine which get rid of objects which are not being used by a Java application anymore. It is a form of automatic management.
+
+The garbage collecter looks for objects which are not being used any more and get rid of them, freeing up the memory so other new objets can use that piece of memory.
+
+Automatic memory schema like garbage collection makes it so that programmer does not have to worry so much about memory management issues, so he or she can focus more on developing the application they need to develop.
